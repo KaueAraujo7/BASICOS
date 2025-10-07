@@ -1,0 +1,8 @@
+nome = input('dig.seu nome:')
+email = input('dig.seu email:')
+idade = int(input('dig.sua idade:'))
+altura =float(input('dig. sua altura;'))
+print(nome)
+print(email)
+print(idade)
+print(altura)

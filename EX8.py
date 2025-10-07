@@ -1,0 +1,5 @@
+nota1=float(input('dig. sua nota:'))
+nota2=float(input('dig. sua nota:'))
+nota3=float(input('dig. sua nota:'))
+media=int((nota1+nota2+nota3)/3)
+print('sua media é: ',media)
